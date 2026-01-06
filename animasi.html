@@ -1,0 +1,37 @@
+<!DOCTYPE html> <!-- Dokumen ini menggunakan HTML5.-->
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Animasi Bola</title> <!-- NAMA WEBSITE.-->
+    <style>
+        body {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            background: blue;
+        }
+
+        .bola {
+            width: 100px;
+            height: 100px;
+            background: red;
+            border-radius: 50%;
+            animation: gerak 3s infinite alternate;
+        }
+
+        @keyframes gerak {
+            from {
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(1000px);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="bola"></div>
+
+</body>
+</html>
